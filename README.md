@@ -12,7 +12,7 @@ Use a 7th-generation iPod nano with a compatible NanoApps resident and retailOS 
 
 ## Build
 
-Get the NanoApps checkout at the revision in `SDK-REVISION.txt` and an `arm-none-eabi-gcc` toolchain. This build used xPack GCC 15.2.1-1.1. Install Python dependencies `pyelftools` and `PyYAML`, then run
+ (Optional) Get the NanoApps checkout at the revision in `SDK-REVISION.txt` and an `arm-none-eabi-gcc` toolchain. This build used xPack GCC 15.2.1-1.1. Install Python dependencies `pyelftools` and `PyYAML`, then run
 
 ```sh
 python build.py --sdk-repo PATH_TO_NANOAPPS --gcc PATH_TO_ARM_GCC --output NanoDash-0.1.zip

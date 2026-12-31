@@ -1,6 +1,6 @@
 # NanoDash
 
-A running cube game based on Geometry Dash by RobTop Games for the iPod Nano 7th gen, built with [NanoApps](https://github.com/nfzerox/NanoApps).
+A running cube game based on Geometry Dash by RobTop Games for the iPod Nano 7th gen (nanoapps flash required), built with [NanoApps](https://github.com/nfzerox/NanoApps).
 
 ## Play
 
